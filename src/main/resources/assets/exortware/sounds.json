@@ -1,0 +1,11 @@
+{
+  "amethyst": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "exortware:amethyst",
+        "stream": true
+      }
+    ]
+  }
+}
